@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "A clean web interface helping university students inspect potentially suspicious SMS messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
