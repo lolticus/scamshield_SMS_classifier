@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { AdversarialSandboxSection } from './components/AdversarialSandboxSection';
 import { ClassificationResultSection } from './components/ClassificationResultSection';
 import { DatasetPreprocessingSection } from './components/DatasetPreprocessingSection';
 import { HeaderIntro } from './components/HeaderIntro';
@@ -230,6 +231,8 @@ export default function App() {
             />
           </div>
         </div>
+
+        <AdversarialSandboxSection trainedModel={trainedModel} />
 
         <HowItWorksSection />
       </main>
